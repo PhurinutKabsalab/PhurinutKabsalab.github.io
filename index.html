@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Justin Kabsalab | Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fa; color: #222; }
+    nav { background: #1f4e78; padding: 14px; text-align: center; }
+    nav a { color: white; margin: 0 14px; text-decoration: none; font-weight: bold; }
+    section { max-width: 700px; margin: 30px auto; padding: 0 20px; display: none; }
+    section:target { display: block; }
+    #about { display: block; }
+    section:target ~ #about { display: none; }
+    h1 { color: #1f4e78; }
+    .card { background: white; padding: 16px; margin-bottom: 14px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About me</a>
+    <a href="#activities">Activities</a>
+    <a href="#experience">Experience</a>
+  </nav>
+
+  <section id="about">
+    <h1>About me</h1>
+    <p>สวัสดีครับ ผมชื่อ จัสติน นิสิตวิศวกรรมเคมี ชั้นปีที่ 3 มหาวิทยาลัยเกษตรศาสตร์</p>
+  </section>
+
+  <section id="activities">
+    <h1>Activities</h1>
+    <div class="card">
+      <h3>ชื่อกิจกรรมที่ 1</h3>
+      <p>ช่วงเวลา | บทบาท</p>
+      <p>สิ่งที่ทำหรือได้เรียนรู้</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h1>Experience</h1>
+    <div class="card">
+      <h3>ชื่อประสบการณ์ที่ 1</h3>
+      <p>ช่วงเวลา | บทบาท</p>
+      <p>รายละเอียด</p>
+    </div>
+  </section>
+</body>
+</html>
